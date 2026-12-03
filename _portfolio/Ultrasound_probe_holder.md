@@ -1,6 +1,6 @@
 ---
 title: "Ultrasound Probe Holder for Nurse Ellie"
-excerpt: "A custom-fitted, wipe-clean holder that lets an ER nurse use either ultrasound probe without a hand."
+excerpt: "A custom-fitted, top-down modelled holder that lets an ER nurse use either ultrasound probe without a hand."
 header:
   teaser: /assets/images/ultrasound/teaser.jpg
 gallery:
@@ -50,7 +50,7 @@ The holder has three printed parts and off-the-shelf fastenings:
 
 To swap probes, Ellie slides one cap off, lifts the probe out of its seat, drops in the other probe and slides its cap on. No tools are needed.
 
-<iframe src="PASTE_FUSION_EMBED_URL_HERE" width="100%" height="500" frameborder="0" allowfullscreen></iframe>
+<iframe src="(https://a360.co/4lqhPbQ)" width="100%" height="500" frameborder="0" allowfullscreen></iframe>
 
 ## Top-down modelling
 
