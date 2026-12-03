@@ -62,11 +62,11 @@ I started by inserting the 3D scan of Ellie's arm and grounding it, then positio
 
 **Probe caps (driven by the probes and the plate).** Each cap started as a block spanning the plate's flanges, extruded to just past the front of its probe. Cutting it with its own probe created the channel, and cutting it with the plate created the dovetail grooves and detent notch automatically. Clearances were then added with Press Pull.
 
-The design is parametric: strap slot sizes, tab angle, rail dimensions, clearances and cap height are all user parameters, so I can adjust the fit after testing without remodelling. The caps are joined to the plate with As-Built Slider joints, which show how they slide on.
+The design is parametric, therefore, strap slot sizes, tab angle, rail dimensions, clearances and cap height are all user parameters, so I can adjust the fit after testing without remodelling. The caps are joined to the plate with As-Built Slider joints, which show how they slide on.
 
 ## Why this design, and testing
 
-My first prototype used press-fit caps on small pegs. When printed, the pegs wouldn't go into the holes: the holes had been cut by the pegs themselves, leaving zero clearance. Several edges were also sharp. Screwing the caps on would have been more secure, but it would have meant Ellie needing a tool every time she changed probes, which isn't practical in an ER.
+My first prototype used press-fit caps on small pegs. When printed, the pegs wouldn't go into the holes since the holes had been cut by the pegs themselves, leaving zero clearance. Several edges were also sharp. Screwing the caps on would have been more secure, but it would have meant Ellie needing a tool every time she changed probes, which isn't practical in an ER.
 
 ![First prototype with press-fit peg caps](/assets/images/ultrasound/v1-print.jpg)
 
