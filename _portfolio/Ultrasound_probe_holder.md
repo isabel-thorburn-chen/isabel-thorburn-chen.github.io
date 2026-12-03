@@ -50,7 +50,7 @@ The holder has three printed parts and off-the-shelf fastenings:
 
 To swap probes, Ellie slides one cap off, lifts the probe out of its seat, drops in the other probe and slides its cap on. No tools are needed.
 
-<iframe src="(https://a360.co/4lqhPbQ)" width="100%" height="500" frameborder="0" allowfullscreen></iframe>
+<iframe src="https://a360.co/4lqhPbQ" width="100%" height="500" frameborder="0" allowfullscreen></iframe>
 
 ## Top-down modelling
 
