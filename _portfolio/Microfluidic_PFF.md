@@ -2,7 +2,7 @@
 title: "Enhanced Pinched Flow Fractionation Device"
 excerpt: "A resin-printed mould for a PDMS microfluidic chip that sorts particles by size."
 header:
-  teaser: /assets/images/pff-device/teaser.jpg
+  teaser: /assets/images/pff-device/teaserMF.jpg
 gallery:
   - url: /assets/images/pff-device/cad-sketch.jpg
     image_path: /assets/images/pff-device/cad-sketch-th.jpg
@@ -34,17 +34,17 @@ gallery:
     title: "Testing setup"
 ---
 
-![Cast PDMS pinched flow fractionation device](/assets/images/pff-device/hero.jpg)
+![Cast PDMS pinched flow fractionation device](/assets/images/pff-device/heroMF.jpg)
 
 ## Introduction
 
 Pinched flow fractionation (PFF) is a way of sorting particles by size using only the shape of a microchannel. A sample stream and a buffer stream meet in a narrow "pinch", where the buffer pushes every particle flat against one wall. Because a particle's centre can only get as close to the wall as its own radius, larger particles sit slightly further from the wall than smaller ones. When the channel suddenly widens, the flow is laminar, so those small differences in position are scaled up by the ratio of the broad width to the pinch width, and the particles separate into size-dependent streams.
 
-Enhanced PFF (EPFF) adds a snake-like divider to the broad section. The divider splits the flow into a sink, which removes most of the particle-free buffer, and an enhancing path, which captures only the thin layer of fluid carrying the particles. The enhancing path starts narrow and then widens, so it stretches just the particle-containing part of the flow. How much extra separation this gives depends on the ratio of the hydraulic resistances of the enhancing and sink paths, as described by [Vig and Kristensen (2008)](https://doi.org/10.1063/1.3028652).
+Enhanced PFF (EPFF) adds a snake-like divider to the broad section. The divider splits the flow into a sink, which removes most of the particle-free buffer, and an enhancing path, which captures only the thin layer of fluid carrying the particles. The enhancing path starts narrow and then widens, so it stretches just the particle-containing part of the flow. How much extra separation this gives depends on the ratio of the hydraulic resistances of the enhancing and sink paths, as described by [Vig and Kristensen (2008)](https//doi.org/10.1063/1.3028652).
 
 ### Application
 
-One application is isolating circulating tumour cells (CTCs) from blood. CTCs are very rare compared with white blood cells, but they are larger, so a size-based method can separate them. [Pødenphant et al. (2015)](https://doi.org/10.1039/c5lc01014d) used PFF to separate cancer cells from white blood cells at efficiencies above 90%. Compared with filters, PFF is continuous and label-free and does not clog, and the cells are not squeezed through pores, so they stay viable for further analysis.
+One application is isolating circulating tumour cells (CTCs) from blood. CTCs are very rare compared with white blood cells, but they are larger, so a size-based method can separate them. [Pødenphant et al. (2015)](https//doi.org/10.1039/c5lc01014d) used PFF to separate cancer cells from white blood cells at efficiencies above 90%. Compared with filters, PFF is continuous and label-free and does not clog, and the cells are not squeezed through pores, so they stay viable for further analysis.
 
 My device works at a larger scale, sorting 53–63 µm and 125–150 µm particles. Hypothetically, a sorter like this could grade microbeads or microcapsules for drug delivery, separate pollen or plankton by size in water samples, or remove oversized particles from a powder or slurry before it reaches a narrow nozzle.
 
@@ -66,7 +66,7 @@ Each outlet is a triangle that tapers from the wide segment down to a 1 mm mouth
 
 ### Balancing the outlet flows
 
-For the separation to work, each outlet has to take the right share of the flow: about 80% through the buffer outlet, 12% through the large outlet and 8% through the small outlet. If one outlet pulls too much, the dividing streamlines shift and particles end up in the wrong outlet. In this year's setup, a syringe pump on each outlet withdraws fluid at a set rate, so the split is controlled directly instead of by channel resistance. In the geometry, the snake's resistances were sized to give the same 20/80 split between the enhancing path and the sink, so the pumps and the channels work together rather than against each other.
+For the separation to work, each outlet has to take the right share of the flow which is about 80% through the buffer outlet, 12% through the large outlet and 8% through the small outlet. If one outlet pulls too much, the dividing streamlines shift and particles end up in the wrong outlet. In this year's setup, a syringe pump on each outlet withdraws fluid at a set rate, so the split is controlled directly instead of by channel resistance. In the geometry, the snake's resistances were sized to give the same 20/80 split between the enhancing path and the sink, so the pumps and the channels work together rather than against each other.
 
 ### Embedded CAD model
 
@@ -99,16 +99,7 @@ For the separation to work, each outlet has to take the right share of the flow:
 
 ### From mould to device
 
-After I printed and post-processed the mould, Prof. Florian coated it, cast the PDMS and bonded the device, then returned it to us for testing. The steps were:
-
-1. Check that the inside of the mould has an even sheen with no glossy patches of uncured resin.
-2. Coat the mould with parylene.
-3. Mix SYLGARD 184 PDMS at a 10:1 base-to-curing-agent ratio and degas it under vacuum to remove bubbles.
-4. Pour the PDMS into the mould and cure it overnight at 55 °C.
-5. Peel the PDMS out of the mould. The posts leave through-holes for the inlets and outlets.
-6. Clean the PDMS and a glass slide, handling them only with Kimwipes.
-7. Plasma-treat both surfaces, then press them together around the edges without pressing on the channels.
-8. Insert the barbs, connect the tubing to the syringe pumps and prime the channels with buffer to clear any air.
+Once the mould was printed and post-processed, Prof. Florian turned it into the final device and returned it to us for testing. Based on the assignment notes, the mould is coated with parylene, then SYLGARD 184 PDMS is mixed at 10:1, poured into the mould and cured overnight at 55 °C. The cured PDMS is peeled out, leaving through-holes where the posts were, then plasma-treated and bonded to a glass slide. Finally, the barbs and tubing are attached so the device can be connected to the syringe pumps.
 
 ![PDMS device and glass slide being plasma treated](/assets/images/pff-device/plasma.jpg)
 *Plasma treating image supplied by Prof. Florian.*
@@ -147,7 +138,7 @@ To process more sample, several devices could run in parallel or be printed on t
 
 ### What limits the smallest particle size?
 
-The main limit is the printer. Separation depends on particle size relative to the pinch, and the pinch cannot be narrower than the printer allows, so very small particles barely move away from the wall. Surface roughness also matters: particles smaller than about 50 µm can get caught on, or follow, the roughness of the printed channel walls. Finally, the sample stream has to be thinner than the smallest particle radius in the pinch, which needs very high buffer-to-sample flow ratios. For sub-micron particles, Brownian motion would also blur the bands.
+The main limit is the printer. Separation depends on particle size relative to the pinch, and the pinch cannot be narrower than the printer allows, so very small particles barely move away from the wall. Surface roughness also matters since particles smaller than about 50 µm can get caught on, or follow, the roughness of the printed channel walls. Finally, the sample stream has to be thinner than the smallest particle radius in the pinch, which needs very high buffer-to-sample flow ratios. For sub-micron particles, Brownian motion would also blur the bands.
 
 ## Picture gallery
 
