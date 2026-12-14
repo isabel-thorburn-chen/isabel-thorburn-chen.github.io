@@ -1,6 +1,6 @@
 ---
 title: "Ultrasound Probe Holder for Nurse Ellie"
-excerpt: "A custom-fitted, wipe-clean holder that lets an ER nurse use different-sized ultrasound probes without a hand."
+excerpt: "A custom-fitted, wipe-clean holder that lets an ER nurse use either ultrasound probe without a hand."
 header:
   teaser: /assets/images/ultrasound/teaser.jpg
 gallery:
@@ -20,37 +20,33 @@ gallery:
     image_path: /assets/images/ultrasound/v2-cap-slim-th.jpg
     alt: "Cap for the slim probe"
     title: "Slim probe cap"
-  - url: /assets/images/ultrasound/v2-rails-closeup.jpg
-    image_path: /assets/images/ultrasound/v2-rails-closeup-th.jpg
-    alt: "Close-up of a cap on the dovetail rails"
-    title: "Dovetail rails and detent"
   - url: /assets/images/ultrasound/v2-mounted-large.jpg
     image_path: /assets/images/ultrasound/v2-mounted-large-th.jpg
-    alt: "Holder on the plaster hand with the large probe"
-    title: "Mounted with the large probe"
+    alt: "Holder with the large probe in place"
+    title: "In use with the large probe"
   - url: /assets/images/ultrasound/v2-mounted-slim.jpg
     image_path: /assets/images/ultrasound/v2-mounted-slim-th.jpg
-    alt: "Holder on the plaster hand with the slim probe"
-    title: "Mounted with the slim probe"
+    alt: "Holder with the slim probe in place"
+    title: "In use with the slim probe"
 ---
 
-![Holder on the plaster hand with a probe in place](/assets/images/ultrasound/hero.jpg)
+![Ellie trying on the holder](/assets/images/ultrasound/hero.jpg)
 
 ## Ellie's need
 
-Ellie is an ER nurse whose hand ends just above the wrist. She has full wrist mobility, which she uses to steer an ultrasound probe, but nothing to grip it with. At the moment she tapes the probe to her arm. That works, but the probe shifts over time and when she presses down, and the tape looks makeshift. She joked about having to reassure patients that she knows what she's doing. She needed a holder that fits both of her department's probes, keeps them close to her palm and stable under pressure, survives germicidal wipes, and looks like a bit more professional than her tape method.
+Ellie is an ER nurse whose hand ends just above the wrist. She has full wrist mobility, which she uses to steer an ultrasound probe, but nothing to grip it with. At the moment she tapes the probe to her arm. That works, but the probe shifts over time and when she presses down, and the tape looks makeshift. She joked about having to reassure patients that she knows what she's doing. She needed a holder that fits both of her department's probes, keeps them close to her palm and stable under pressure, survives germicidal wipes, and looks a bit more professional than her tape method.
 
 ## Design overview
 
 The holder has three printed parts and an off-the-shelf strap:
 
 - **Palm plate:** a custom-fitted plate that sits against Ellie's palm, with two strap tabs and dovetail rails either side of the probe seat.
-- **Two probe caps,** one per probe - each cap wraps the front of its probe and slides onto the rails until a detent clicks it into place.
-- **Strap:** 1" nylon webbing with a lengthening loops runs diagonally around the back of her hand.
+- **Two probe caps,** one per probe: each cap wraps the front of its probe and slides onto the rails until a detent clicks it into place.
+- **Strap:** 1" nylon webbing with adjustable loops that runs diagonally around the back of her hand.
 
 To swap probes, Ellie slides one cap off, lifts the probe out of its seat, drops in the other probe and slides its cap on. No tools are needed.
 
-<iframe src="https://a360.co/48XzWyC" width="100%" height="500" frameborder="0" allowfullscreen></iframe>
+<iframe src="PASTE_FUSION_EMBED_URL_HERE" width="100%" height="500" frameborder="0" allowfullscreen></iframe>
 
 ## Designing around Ellie's wrist
 
@@ -60,7 +56,6 @@ Ellie's wrist is her most useful tool: she uses it to tilt, rock and angle the p
 - **The strap stays on the hand.** The strap runs diagonally around the back of the hand and stays in front of the wrist crease, so it holds the plate in place without tightening when she bends her wrist.
 - **The probe moves with her hand.** The plate fits her palm closely and the probe locks rigidly into it, so every wrist movement goes straight to the probe. Rotating her forearm turns the probe as well.
 - **No extra joint, for now.** The brief suggested one degree of freedom might help the probe follow the patient's arm. I chose not to add one in this version, because her wrist already gives her a wide range with fine control, and a loose joint would add wobble when she presses down. A lockable rotating carriage is the first thing I would add next.
-
 
 ## Top-down modelling
 
@@ -72,19 +67,19 @@ I started by inserting the 3D scan of Ellie's arm and grounding it, then positio
 
 **Probe caps (driven by the probes and the plate).** Each cap started as a block spanning the plate's flanges, extruded to just past the front of its probe. Cutting it with its own probe created the channel, and cutting it with the plate created the dovetail grooves and detent notch automatically. Clearances were then added with Press Pull, and the front corners were rounded so each cap follows the shape of its probe.
 
-The design is parametric so strap slot sizes, tab angle, rail dimensions, clearances and cap height are all user parameters, so I could adjust the fit for a different printing process without remodelling. The palm plate is joined to the arm with an As-Built Rigid joint, and each cap is joined to the plate with an As-Built Slider joint, which shows how the caps slide on.
+The design is parametric: strap slot sizes, tab angle, rail dimensions, clearances and cap height are all user parameters, so I could adjust the fit for a different printing process without remodelling. The palm plate is joined to the arm with an As-Built Rigid joint, and each cap is joined to the plate with an As-Built Slider joint, which shows how the caps slide on.
 
 ## Why this design, and testing
 
-My first prototype was printed in Tough 1500 resin and used press-fit caps on small pegs. When printed, the pegs wouldn't go into the holes. The holes had been cut by the pegs themselves, leaving zero clearance (easily avoidable and easily fixable but I had other issues with the design that led me to scrap the press fit). The part also needed a lot of supports, which left a rough, bumpy surface, and several edges were sharp. Screwing the caps on would have been more secure, but it would have meant Ellie needing a tool every time she changed probes, which isn't practical in an ER.
+My first prototype was printed in Tough 1500 resin and used press-fit caps on small pegs. When printed, the pegs wouldn't go into the holes. The holes had been cut by the pegs themselves, leaving zero clearance (easily avoidable and easily fixable, but I had other issues with the design that led me to scrap the press fit). The part also needed a lot of supports, which left a rough, bumpy surface, and several edges were sharp. Screwing the caps on would have been more secure, but it would have meant Ellie needing a tool every time she changed probes, which isn't practical in an ER.
 
 ![First prototype in Tough 1500 resin](/assets/images/ultrasound/v1-print.jpg)
 
 For version 2 I switched to dovetail rails with a click detent. The rails stop the cap pulling straight off while still letting Ellie slide it off by hand. Pressing down pushes the probe into the seat, and the flare at the probe's head stops it sliding up. I also slimmed the plate, rounded the caps and filleted far more edges than in the first version, so there are no sharp corners against her skin.
 
-The strap runs diagonally across the back of her hand, so it pulls the plate into her palm and resists it sliding off the end of the hand. A side-release buckle can be done up and released one-handed.
+The strap runs diagonally across the back of her hand, so it pulls the plate into her palm and resists it sliding off the end of the hand. Ellie can tighten it one-handed by pulling the loose ends through the loops.
 
-In testing, everything fit well. The plate sat securely on the plaster hand, both probes stayed in place under firm pressure, and the caps clicked onto the rails as intended. Ellie liked that she kept the full range of motion in her wrist. The main drawback was putting the caps on since the probe had to sit in a very precise position in the seat for the cap to slide over it easily, which made swapping probes fiddly.
+In testing, everything fit well. The plate sat securely on the plaster hand, both probes stayed in place under firm pressure, and the caps clicked onto the rails as intended. Ellie liked that she kept the full range of motion in her wrist. The main drawback was putting the caps on, since the probe had to sit in a very precise position in the seat for the cap to slide over it easily, which made swapping probes fiddly.
 
 ## Material choice
 
@@ -105,7 +100,7 @@ Changing process meant changing tolerances. Following Formlabs' minimum assembly
 
 ## Assembly instructions
 
-1. Place the plate against the palm and tighten the strap around the back of the hand. Tighten by pulling the loose ends.
+1. Place the plate against the palm and wrap the strap around the back of the hand, then tighten it by pulling the loose ends.
 2. Seat the probe in the plate, then slide its cap down the rails until it clicks.
 
 ## Picture gallery
