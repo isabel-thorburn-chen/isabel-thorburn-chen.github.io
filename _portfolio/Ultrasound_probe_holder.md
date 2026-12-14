@@ -1,6 +1,6 @@
 ---
 title: "Ultrasound Probe Holder for Nurse Ellie"
-excerpt: "A custom-fitted, wipe-clean holder that lets an ER nurse use either ultrasound probe without a hand."
+excerpt: "A custom-fitted, wipe-clean holder that lets an ER nurse use different-sized ultrasound probes without a hand."
 header:
   teaser: /assets/images/ultrasound/teaser.jpg
 gallery:
