@@ -38,15 +38,15 @@ gallery:
 
 ## Ellie's need
 
-Ellie is an ER nurse whose hand ends just above the wrist. She has full wrist mobility, which she uses to steer an ultrasound probe, but nothing to grip it with. At the moment she tapes the probe to her arm. That works, but the probe shifts over time and when she presses down, and the tape looks makeshift. She joked about having to reassure patients that she knows what she's doing. She needed a holder that fits both of her department's probes, keeps them close to her palm and stable under pressure, survives germicidal wipes, and looks like a professional piece of equipment.
+Ellie is an ER nurse whose hand ends just above the wrist. She has full wrist mobility, which she uses to steer an ultrasound probe, but nothing to grip it with. At the moment she tapes the probe to her arm. That works, but the probe shifts over time and when she presses down, and the tape looks makeshift. She joked about having to reassure patients that she knows what she's doing. She needed a holder that fits both of her department's probes, keeps them close to her palm and stable under pressure, survives germicidal wipes, and looks like a bit more professional than her tape method.
 
 ## Design overview
 
 The holder has three printed parts and an off-the-shelf strap:
 
 - **Palm plate:** a custom-fitted plate that sits against Ellie's palm, with two strap tabs and dovetail rails either side of the probe seat.
-- **Two probe caps,** one per probe: each cap wraps the front of its probe and slides onto the rails until a detent clicks it into place.
-- **Strap:** 1" nylon webbing with a side-release buckle runs diagonally around the back of her hand.
+- **Two probe caps,** one per probe - each cap wraps the front of its probe and slides onto the rails until a detent clicks it into place.
+- **Strap:** 1" nylon webbing with a lengthening loops runs diagonally around the back of her hand.
 
 To swap probes, Ellie slides one cap off, lifts the probe out of its seat, drops in the other probe and slides its cap on. No tools are needed.
 
@@ -59,13 +59,12 @@ Ellie's wrist is her most useful tool: she uses it to tilt, rock and angle the p
 - **The plate stops before the wrist.** I closed off the plate outline just in front of the wrist crease and controlled that edge with a parameter, so nothing rigid crosses the joint and flexing, extending and side-bending her wrist aren't blocked.
 - **The strap stays on the hand.** The strap runs diagonally around the back of the hand and stays in front of the wrist crease, so it holds the plate in place without tightening when she bends her wrist.
 - **The probe moves with her hand.** The plate fits her palm closely and the probe locks rigidly into it, so every wrist movement goes straight to the probe. Rotating her forearm turns the probe as well.
-- **No extra joint, for now.** The brief suggested one degree of freedom might help the probe follow the patient's arm. I chose not to add one in this version, because her wrist already gives her a wide range with fine control, and a loose joint would add wobble when she presses down. A lockable rotating carriage is the first thing I would add next (see below).
+- **No extra joint, for now.** The brief suggested one degree of freedom might help the probe follow the patient's arm. I chose not to add one in this version, because her wrist already gives her a wide range with fine control, and a loose joint would add wobble when she presses down. A lockable rotating carriage is the first thing I would add next.
 
-![Holder on the plaster hand with the wrist bent](/assets/images/ultrasound/v2-wrist-motion.jpg)
 
 ## Top-down modelling
 
-Top-down modelling means designing parts inside the assembly, using the existing geometry as references, so parts fit by construction and update when that geometry changes. I used a hybrid approach in a Hybrid Design: the printed parts were modelled in context as components of the assembly, and the reference models and strap were brought in separately.
+Top-down modelling means designing parts inside the assembly, using the existing geometry as references, so parts fit by construction and update when that geometry changes. I used a hybrid approach in a Hybrid Design. The printed parts were modelled in context as components of the assembly, and the reference models and strap were brought in separately.
 
 I started by inserting the 3D scan of Ellie's arm and grounding it, then positioned the slim and large probe models with their handles overlapping near her palm and fixed them to the arm with As-Built joints.
 
@@ -77,7 +76,7 @@ The design is parametric: strap slot sizes, tab angle, rail dimensions, clearanc
 
 ## Why this design, and testing
 
-My first prototype was printed in Tough 1500 resin and used press-fit caps on small pegs. When printed, the pegs wouldn't go into the holes: the holes had been cut by the pegs themselves, leaving zero clearance. The part also needed a lot of supports, which left a rough, bumpy surface, and several edges were sharp. Screwing the caps on would have been more secure, but it would have meant Ellie needing a tool every time she changed probes, which isn't practical in an ER.
+My first prototype was printed in Tough 1500 resin and used press-fit caps on small pegs. When printed, the pegs wouldn't go into the holes. The holes had been cut by the pegs themselves, leaving zero clearance (easily avoidable and easily fixable but I had other issues with the design that led me to scrap the press fit). The part also needed a lot of supports, which left a rough, bumpy surface, and several edges were sharp. Screwing the caps on would have been more secure, but it would have meant Ellie needing a tool every time she changed probes, which isn't practical in an ER.
 
 ![First prototype in Tough 1500 resin](/assets/images/ultrasound/v1-print.jpg)
 
@@ -85,7 +84,7 @@ For version 2 I switched to dovetail rails with a click detent. The rails stop t
 
 The strap runs diagonally across the back of her hand, so it pulls the plate into her palm and resists it sliding off the end of the hand. A side-release buckle can be done up and released one-handed.
 
-In testing, everything fitted well. The plate sat securely on the plaster hand, both probes stayed in place under firm pressure, and the caps clicked onto the rails as intended. Ellie liked that she kept the full range of motion in her wrist. The main drawback was putting the caps on: the probe had to sit in a very precise position in the seat for the cap to slide over it easily, which made swapping probes fiddly.
+In testing, everything fit well. The plate sat securely on the plaster hand, both probes stayed in place under firm pressure, and the caps clicked onto the rails as intended. Ellie liked that she kept the full range of motion in her wrist. The main drawback was putting the caps on since the probe had to sit in a very precise position in the seat for the cap to slide over it easily, which made swapping probes fiddly.
 
 ![Pressing the probe down on a table to test stability](/assets/images/ultrasound/v2-pressure-test.jpg)
 
@@ -108,9 +107,8 @@ Changing process meant changing tolerances. Following Formlabs' minimum assembly
 
 ## Assembly instructions
 
-1. Thread the webbing through the top tab and fix it with a tri-glide. Thread the other end through the bottom tab and attach the buckle.
-2. Place the plate against the palm and fasten the buckle around the back of the hand. Tighten by pulling the loose end.
-3. Seat the probe in the plate, then slide its cap down the rails until it clicks.
+1. Place the plate against the palm and tighten the strap around the back of the hand. Tighten by pulling the loose ends.
+2. Seat the probe in the plate, then slide its cap down the rails until it clicks.
 
 ## Picture gallery
 
