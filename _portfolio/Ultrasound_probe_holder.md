@@ -72,7 +72,7 @@ I started by inserting the 3D scan of Ellie's arm and grounding it, then positio
 
 **Probe caps (driven by the probes and the plate).** Each cap started as a block spanning the plate's flanges, extruded to just past the front of its probe. Cutting it with its own probe created the channel, and cutting it with the plate created the dovetail grooves and detent notch automatically. Clearances were then added with Press Pull, and the front corners were rounded so each cap follows the shape of its probe.
 
-The design is parametric: strap slot sizes, tab angle, rail dimensions, clearances and cap height are all user parameters, so I could adjust the fit for a different printing process without remodelling. The palm plate is joined to the arm with an As-Built Rigid joint, and each cap is joined to the plate with an As-Built Slider joint, which shows how the caps slide on.
+The design is parametric so strap slot sizes, tab angle, rail dimensions, clearances and cap height are all user parameters, so I could adjust the fit for a different printing process without remodelling. The palm plate is joined to the arm with an As-Built Rigid joint, and each cap is joined to the plate with an As-Built Slider joint, which shows how the caps slide on.
 
 ## Why this design, and testing
 
@@ -85,8 +85,6 @@ For version 2 I switched to dovetail rails with a click detent. The rails stop t
 The strap runs diagonally across the back of her hand, so it pulls the plate into her palm and resists it sliding off the end of the hand. A side-release buckle can be done up and released one-handed.
 
 In testing, everything fit well. The plate sat securely on the plaster hand, both probes stayed in place under firm pressure, and the caps clicked onto the rails as intended. Ellie liked that she kept the full range of motion in her wrist. The main drawback was putting the caps on since the probe had to sit in a very precise position in the seat for the cap to slide over it easily, which made swapping probes fiddly.
-
-![Pressing the probe down on a table to test stability](/assets/images/ultrasound/v2-pressure-test.jpg)
 
 ## Material choice
 
