@@ -56,11 +56,11 @@ The aim of this project was to use generative design to create a lightweight ska
 
 **AlSi10Mg outcome**
 
-<iframe src="PASTE_ALSI10MG_EMBED_URL_HERE" width="100%" height="500" frameborder="0" allowfullscreen></iframe>
+<iframe src="https://a360.co/4Bqt7BE" width="100%" height="500" frameborder="0" allowfullscreen></iframe>
 
 **17-4 PH outcome**
 
-<iframe src="PASTE_174PH_EMBED_URL_HERE" width="100%" height="500" frameborder="0" allowfullscreen></iframe>
+<iframe src="https://a360.co/4CYO881" width="100%" height="500" frameborder="0" allowfullscreen></iframe>
 
 ## Study setup
 
