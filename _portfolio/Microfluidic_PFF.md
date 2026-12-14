@@ -2,7 +2,7 @@
 title: "Enhanced Pinched Flow Fractionation Device"
 excerpt: "A resin-printed mould for a PDMS microfluidic chip that sorts particles by size."
 header:
-  teaser: /assets/images/pff-device/teaserMF.jpg
+  teaser: /assets/images/pff-device/teaser.jpg
 gallery:
   - url: /assets/images/pff-device/cad-sketch.jpg
     image_path: /assets/images/pff-device/cad-sketch-th.jpg
@@ -34,7 +34,7 @@ gallery:
     title: "Testing setup"
 ---
 
-![Cast PDMS pinched flow fractionation device](/assets/images/pff-device/heroMF.jpg)
+![Cast PDMS pinched flow fractionation device](/assets/images/pff-device/hero.jpg)
 
 ## Introduction
 
@@ -45,6 +45,8 @@ Enhanced PFF (EPFF) adds a snake-like divider to the broad section. The divider 
 ### Application
 
 One application is isolating circulating tumour cells (CTCs) from blood. CTCs are very rare compared with white blood cells, but they are larger, so a size-based method can separate them. [Pødenphant et al. (2015)](https://doi.org/10.1039/c5lc01014d) used PFF to separate cancer cells from white blood cells at efficiencies above 90%. Compared with filters, PFF is continuous and label-free and does not clog, and the cells are not squeezed through pores, so they stay viable for further analysis.
+
+My device works at a larger scale, sorting 53–63 µm and 125–150 µm particles. Hypothetically, a sorter like this could grade microbeads or microcapsules for drug delivery, separate pollen or plankton by size in water samples, or remove oversized particles from a powder or slurry before it reaches a narrow nozzle.
 
 ## Design
 
@@ -57,6 +59,18 @@ For the snake, I used the EPFF equation to maximise the resistance ratio R<sub>E
 To place the outlets, I used the minimum and maximum particle sizes to predict where each band would sit in the wide segment. The small particles should land 2.6–3.1 mm from the top wall and the large particles 6.2–7.4 mm. I put a 1.5 mm wall midway between the two bands (3.9–5.4 mm), giving about 0.75 mm of clearance on each side, and the sink feeds the buffer outlet. Every dimension is a parameter in Fusion, so the resistance ratio and the outlet split update automatically if a channel size changes.
 
 ![Channel regions selected for the extrude](/assets/images/pff-device/cad-channels.jpg)
+
+### Outlet geometry and ports
+
+Each outlet is a triangle that tapers from the wide segment down to a 1 mm mouth. The small outlet collects the top 3.9 mm of the wide segment, the large outlet collects 5.4–12 mm, and the buffer outlet collects the 5.5 mm wide sink. Tapering gradually, instead of stepping down, keeps the streamlines smooth and avoids corners where bubbles collect. The 1 mm posts sit at each mouth, 45.5 mm from the end of the pinch and 2, 8.5 and 16.25 mm from the top wall, so the ports are at least 5 mm apart and well clear of the 3 mm bonding edge.
+
+### Balancing the outlet flows
+
+For the separation to work, each outlet has to take the right share of the flow: about 80% through the buffer outlet, 12% through the large outlet and 8% through the small outlet. If one outlet pulls too much, the dividing streamlines shift and particles end up in the wrong outlet. In this year's setup, a syringe pump on each outlet withdraws fluid at a set rate, so the split is controlled directly instead of by channel resistance. In the geometry, the snake's resistances were sized to give the same 20/80 split between the enhancing path and the sink, so the pumps and the channels work together rather than against each other.
+
+### Embedded CAD model
+
+<iframe src="PASTE_FUSION_EMBED_URL_HERE" width="100%" height="500" frameborder="0" allowfullscreen></iframe>
 
 | Parameter | Value |
 |---|---|
@@ -74,17 +88,30 @@ To place the outlets, I used the minimum and maximum particle sizes to predict w
 
 ## Instructions
 
+### Printing the mould
+
 1. Design the mould in Fusion, with channels as raised features on the provided 25 × 75 mm base and 1 mm posts for the inlets and outlets.
 2. Print on the Form 4 with the bottom face parallel to the build plate.
 3. Wash for 5 minutes on the build plate and 5 minutes off it, then dry upside down for 30 minutes.
 4. Cure for 60 seconds at room temperature with the supports still on, then remove the supports without touching the inside of the mould.
-5. Pour 10:1 PDMS and cure it overnight at 55 °C.
-6. Peel the PDMS off, plasma-treat it with a glass slide and bond the two together.
-7. Insert the barbs and tubing, then connect the syringe pumps.
 
 ![Resin-printed mould](/assets/images/pff-device/mould.jpg)
 
+### From mould to device
+
+After I printed and post-processed the mould, Prof. Florian coated it, cast the PDMS and bonded the device, then returned it to us for testing. The steps were:
+
+1. Check that the inside of the mould has an even sheen with no glossy patches of uncured resin.
+2. Coat the mould with parylene.
+3. Mix SYLGARD 184 PDMS at a 10:1 base-to-curing-agent ratio and degas it under vacuum to remove bubbles.
+4. Pour the PDMS into the mould and cure it overnight at 55 °C.
+5. Peel the PDMS out of the mould. The posts leave through-holes for the inlets and outlets.
+6. Clean the PDMS and a glass slide, handling them only with Kimwipes.
+7. Plasma-treat both surfaces, then press them together around the edges without pressing on the channels.
+8. Insert the barbs, connect the tubing to the syringe pumps and prime the channels with buffer to clear any air.
+
 ![PDMS device and glass slide being plasma treated](/assets/images/pff-device/plasma.jpg)
+*Plasma treating image supplied by Prof. Florian.*
 
 ![Cast PDMS device bonded to a glass slide](/assets/images/pff-device/device.jpg)
 
@@ -94,9 +121,21 @@ To place the outlets, I used the minimum and maximum particle sizes to predict w
 
 {% include video id="YOUR_YOUTUBE_ID" provider="youtube" %}
 
-During testing, the syringe pump that controls the outlet flow rates broke down, so we could not set the flow split between the three outlets. The design depends on that split as the enhancing path needs about 20% of the flow, divided between the small and large outlets. Without it, the flow divided according to the downstream tubing instead of the design. [Describe what the video shows, e.g. where the particles travelled, whether they followed the top wall into the narrow path, and which outlets they reached.] [Mention any bubbles or other issues you saw.]
+During testing, the syringe pump that controls the outlet flow rates broke down, so we could not set the flow split between the three outlets. The design depends on that split: the enhancing path needs about 20% of the flow, divided between the small and large outlets. Without it, the flow divided according to the downstream tubing instead of the design. [Describe what the video shows, e.g. where the particles travelled, whether they followed the top wall into the narrow path, and which outlets they reached.] [Mention any bubbles or other issues you saw.]
+
+## Future improvements
+
+- **Passive flow balancing as a backup.** Testing showed how much the device relies on the outlet pumps. Giving each outlet a channel whose resistance matches its share of the flow, for example a longer or narrower serpentine for the small and large outlets, would keep the split roughly right even without pumps.
+- **Rounded corners.** Filleting the corners at the snake's step and at the rectangle's corners would remove dead zones where bubbles collect.
+- **Support pillars in the sink.** The 19 mm wide, 0.3 mm tall chamber is a wide PDMS span that could sag during bonding. A few small pillars in the sink, away from the enhancing path, would hold the ceiling up.
+- **Wider inlets.** Widening the 0.3 mm inlets to match the 0.6 mm pinch would lower their resistance and reduce bubble trapping.
+- **Correcting the outlet split from test data.** The 1D model overestimates how far particles travel from the wall. Measuring where the bands actually sit and moving the split wall to match would improve accuracy.
 
 ## Discussion
+
+### Why coat the mould with parylene?
+
+Resin-printed moulds can leach uncured monomer and photoinitiator from their surface. These chemicals poison the platinum catalyst that cures PDMS, leaving the PDMS sticky or uncured where it touches the mould. A thin, vapour-deposited parylene coating seals the resin surface with an inert barrier, so the PDMS cures properly and releases cleanly. The coating is only a few microns thick and conformal, so it does not noticeably change the channel dimensions.
 
 ### Why resin printing?
 
@@ -108,7 +147,7 @@ To process more sample, several devices could run in parallel or be printed on t
 
 ### What limits the smallest particle size?
 
-The main limit is the printer. Separation depends on particle size relative to the pinch, and the pinch cannot be narrower than the printer allows, so very small particles barely move away from the wall. Surface roughness also matters as particles smaller than about 50 µm can get caught on, or follow, the roughness of the printed channel walls. Finally, the sample stream has to be thinner than the smallest particle radius in the pinch, which needs very high buffer-to-sample flow ratios. For sub-micron particles, Brownian motion would also blur the bands.
+The main limit is the printer. Separation depends on particle size relative to the pinch, and the pinch cannot be narrower than the printer allows, so very small particles barely move away from the wall. Surface roughness also matters: particles smaller than about 50 µm can get caught on, or follow, the roughness of the printed channel walls. Finally, the sample stream has to be thinner than the smallest particle radius in the pinch, which needs very high buffer-to-sample flow ratios. For sub-micron particles, Brownian motion would also blur the bands.
 
 ## Picture gallery
 
