@@ -70,7 +70,7 @@ For the separation to work, each outlet has to take the right share of the flow 
 
 ### Embedded CAD model
 
-<iframe src="PASTE_FUSION_EMBED_URL_HERE" width="100%" height="500" frameborder="0" allowfullscreen></iframe>
+<iframe src="https://a360.co/4tVa00b" width="100%" height="500" frameborder="0" allowfullscreen></iframe>
 
 | Parameter | Value |
 |---|---|
