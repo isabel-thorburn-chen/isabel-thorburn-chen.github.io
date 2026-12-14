@@ -2,7 +2,7 @@
 title: "Enhanced Pinched Flow Fractionation Device"
 excerpt: "A resin-printed mould for a PDMS microfluidic chip that sorts particles by size."
 header:
-  teaser: /assets/images/pff-device/teaser.jpg
+  teaser: /assets/images/pff-device/teaserMF.jpg
 gallery:
   - url: /assets/images/pff-device/cad-sketch.jpg
     image_path: /assets/images/pff-device/cad-sketch-th.jpg
@@ -34,7 +34,7 @@ gallery:
     title: "Testing setup"
 ---
 
-![Cast PDMS pinched flow fractionation device](/assets/images/pff-device/hero.jpg)
+![Cast PDMS pinched flow fractionation device](/assets/images/pff-device/heroMF.jpg)
 
 ## Introduction
 
@@ -94,7 +94,7 @@ To place the outlets, I used the minimum and maximum particle sizes to predict w
 
 {% include video id="YOUR_YOUTUBE_ID" provider="youtube" %}
 
-During testing, the syringe pump that controls the outlet flow rates broke down, so we could not set the flow split between the three outlets. The design depends on that split: the enhancing path needs about 20% of the flow, divided between the small and large outlets. Without it, the flow divided according to the downstream tubing instead of the design. [Describe what the video shows, e.g. where the particles travelled, whether they followed the top wall into the narrow path, and which outlets they reached.] [Mention any bubbles or other issues you saw.]
+During testing, the syringe pump that controls the outlet flow rates broke down, so we could not set the flow split between the three outlets. The design depends on that split as the enhancing path needs about 20% of the flow, divided between the small and large outlets. Without it, the flow divided according to the downstream tubing instead of the design. [Describe what the video shows, e.g. where the particles travelled, whether they followed the top wall into the narrow path, and which outlets they reached.] [Mention any bubbles or other issues you saw.]
 
 ## Discussion
 
@@ -108,7 +108,7 @@ To process more sample, several devices could run in parallel or be printed on t
 
 ### What limits the smallest particle size?
 
-The main limit is the printer. Separation depends on particle size relative to the pinch, and the pinch cannot be narrower than the printer allows, so very small particles barely move away from the wall. Surface roughness also matters: particles smaller than about 50 µm can get caught on, or follow, the roughness of the printed channel walls. Finally, the sample stream has to be thinner than the smallest particle radius in the pinch, which needs very high buffer-to-sample flow ratios. For sub-micron particles, Brownian motion would also blur the bands.
+The main limit is the printer. Separation depends on particle size relative to the pinch, and the pinch cannot be narrower than the printer allows, so very small particles barely move away from the wall. Surface roughness also matters as particles smaller than about 50 µm can get caught on, or follow, the roughness of the printed channel walls. Finally, the sample stream has to be thinner than the smallest particle radius in the pinch, which needs very high buffer-to-sample flow ratios. For sub-micron particles, Brownian motion would also blur the bands.
 
 ## Picture gallery
 
