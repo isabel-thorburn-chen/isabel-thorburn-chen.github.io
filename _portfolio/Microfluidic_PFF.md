@@ -38,7 +38,7 @@ gallery:
 
 ## Introduction
 
-Pinched flow fractionation (PFF) is a way of sorting particles by size using only the shape of a microchannel. A sample stream and a buffer stream meet in a narrow "pinch", where the buffer pushes every particle flat against one wall. Because a particle's centre can only get as close to the wall as its own radius, larger particles sit slightly further from the wall than smaller ones. When the channel suddenly widens, the flow is laminar, so those small differences in position are scaled up by the ratio of the broad width to the pinch width, and the particles separate into size-dependent streams.
+Pinched flow fractionation (PFF) is a way of sorting particles by size using only the shape of a microchannel. A sample stream and a buffer stream meet in a narrow "pinch", where the buffer pushes every particle flat against one wall. Because a particle's centre can only get as close to the wall as its own radius, larger particles sit slightly further from the wall than smaller ones. When the channel suddenly widens, the flow is laminar, so those small differences in position are scaled up by the ratio of the broad width to the pinch width, and the particles separate into streams based on their sizes.
 
 Enhanced PFF (EPFF) adds a snake-like divider to the broad section. The divider splits the flow into a sink, which removes most of the particle-free buffer, and an enhancing path, which captures only the thin layer of fluid carrying the particles. The enhancing path starts narrow and then widens, so it stretches just the particle-containing part of the flow. How much extra separation this gives depends on the ratio of the hydraulic resistances of the enhancing and sink paths, as described by [Vig and Kristensen (2008)](https://doi.org/10.1063/1.3028652).
 
@@ -46,7 +46,7 @@ Enhanced PFF (EPFF) adds a snake-like divider to the broad section. The divider 
 
 One application is isolating circulating tumour cells (CTCs) from blood. CTCs are very rare compared with white blood cells, but they are larger, so a size-based method can separate them. [Pødenphant et al. (2015)](https://doi.org/10.1039/c5lc01014d) used PFF to separate cancer cells from white blood cells at efficiencies above 90%. Compared with filters, PFF is continuous and label-free and does not clog, and the cells are not squeezed through pores, so they stay viable for further analysis.
 
-My device works at a larger scale, sorting 53–63 µm and 125–150 µm particles. Hypothetically, a sorter like this could grade microbeads or microcapsules for drug delivery, separate pollen or plankton by size in water samples, or remove oversized particles from a powder or slurry before it reaches a narrow nozzle.
+My device is supposed to work at a larger scale, sorting 53–63 µm and 125–150 µm particles. Hypothetically, a sorter like this could grade microbeads or microcapsules for drug delivery, separate pollen or plankton by size in water samples, or remove oversized particles from a powder or slurry before it reaches a narrow nozzle.
 
 ## Design
 
@@ -66,7 +66,7 @@ Each outlet is a triangle that tapers from the wide segment down to a 1 mm mouth
 
 ### Balancing the outlet flows
 
-For the separation to work, each outlet has to take the right share of the flow: about 80% through the buffer outlet, 12% through the large outlet and 8% through the small outlet. If one outlet pulls too much, the dividing streamlines shift and particles end up in the wrong outlet. In this year's setup, a syringe pump on each outlet withdraws fluid at a set rate, so the split is controlled directly instead of by channel resistance. In the geometry, the snake's resistances were sized to give the same 20/80 split between the enhancing path and the sink, so the pumps and the channels work together rather than against each other.
+For the separation to work, each outlet has to take the right share of the flow. This split is about 80% through the buffer outlet, 12% through the large outlet and 8% through the small outlet. If one outlet pulls too much, the dividing streamlines shift and particles end up in the wrong outlet. In this year's setup, a syringe pump on each outlet withdraws fluid at a set rate, so the split is controlled directly instead of by channel resistance. In the geometry, the snake's resistances were sized to give the same 20/80 split between the enhancing path and the sink, so the pumps and the channels work together rather than against each other.
 
 ### Embedded CAD model
 
@@ -86,20 +86,20 @@ For the separation to work, each outlet has to take the right share of the flow:
 
 ![3D model of the mould](/assets/images/pff-device/cad-3d.jpg)
 
-## Instructions
+## Procedure
 
 ### Printing the mould
 
-1. Design the mould in Fusion, with channels as raised features on the provided 25 × 75 mm base and 1 mm posts for the inlets and outlets.
-2. Print on the Form 4 with the bottom face parallel to the build plate.
-3. Wash for 5 minutes on the build plate and 5 minutes off it, then dry upside down for 30 minutes.
-4. Cure for 60 seconds at room temperature with the supports still on, then remove the supports without touching the inside of the mould.
+1. The mould was designed in Fusion, with channels as raised features on the provided 25 × 75 mm base and 1 mm posts for the inlets and outlets.
+2. It was then printed on the Form 4 with the bottom face parallel to the build plate.
+3. When the print was complete, it was washed for 5 minutes on the build plate and 5 minutes off it, then dry upside down for 30 minutes.
+4. Finally, it was cured for 60 seconds at room temperature with the supports still on, then remove the supports without touching the inside of the mould.
 
 ![Resin-printed mould](/assets/images/pff-device/mould.jpg)
 
 ### From mould to device
 
-Once the mould was printed and post-processed, Prof. Florian turned it into the final device and returned it to us for testing. Based on the assignment notes, the mould is coated with parylene, then SYLGARD 184 PDMS is mixed at 10:1, poured into the mould and cured overnight at 55 °C. The cured PDMS is peeled out, leaving through-holes where the posts were, then plasma-treated and bonded to a glass slide. Finally, the barbs and tubing are attached so the device can be connected to the syringe pumps.
+Once the mould was printed and post-processed, Professor Florian turned it into the final device and returned it to us for testing. Based on the assignment notes, the mould is coated with parylene, then SYLGARD 184 PDMS is mixed at 10:1, poured into the mould and cured overnight at 55 °C. The cured PDMS is peeled out, leaving through-holes where the posts were, then plasma-treated and bonded to a glass slide. Finally, the barbs and tubing are attached so the device can be connected to the syringe pumps.
 
 ![PDMS device and glass slide being plasma treated](/assets/images/pff-device/plasma.jpg)
 *Plasma treating image supplied by Prof. Florian.*
@@ -116,15 +116,13 @@ During testing, the syringe pump that controls the outlet flow rates broke down,
 
 In the video, the particles were pinched against the top wall and captured by the narrow enhancing path, and none left through the buffer outlet. No bubbles formed in the channels. However, every particle, small and large, left through the top (small) outlet. The large particles first followed a path towards the middle outlet, then veered into the top outlet just before the split. This suggests the top outlet was drawing more than its share of the flow, bending the streamlines near the split upwards.
 
-When the TA lifted the middle outlet tube, the result flipped and every particle went to the middle (large) outlet instead. Lifting the tube should have added back-pressure to the middle outlet and sent even more flow to the top, so another change, such as a kink straightening or the other tubes moving, most likely caused this. Either way, it shows how sensitive the split is: a 1 cm difference in tube height adds about 100 Pa, hundreds of times more than the pressure drop through the channels. Without controlled outlet flow rates, the tubing decides where the particles go, not the channel design.
+We then lifted the middle outlet tube to vary the flow rate, the result flipped and every particle went to the middle (large) outlet instead. Lifting the tube should have added back-pressure to the middle outlet and sent even more flow to the top, so another change, such as a kink straightening or the other tubes moving, most likely caused this. Either way, it showed how sensitive the split is. A 1 cm difference in tube height adds about 100 Pa, hundreds of times more than the pressure drop through the channels. Without controlled outlet flow rates, the tubing decides where the particles go, not the channel design.
 
 ## Future improvements
 
-- **Passive flow balancing as a backup.** Testing showed how much the device relies on the outlet pumps. Giving each outlet a channel whose resistance matches its share of the flow, for example a longer or narrower serpentine for the small and large outlets, would keep the split roughly right even without pumps.
-- **Rounded corners.** Filleting the corners at the snake's step and at the rectangle's corners would remove dead zones where bubbles collect.
-- **Support pillars in the sink.** The 19 mm wide, 0.3 mm tall chamber is a wide PDMS span that could sag during bonding. A few small pillars in the sink, away from the enhancing path, would hold the ceiling up.
-- **Wider inlets.** Widening the 0.3 mm inlets to match the 0.6 mm pinch would lower their resistance and reduce bubble trapping.
-- **Correcting the outlet split from test data.** The 1D model overestimates how far particles travel from the wall. Measuring where the bands actually sit and moving the split wall to match would improve accuracy.
+- **Longer, resistance-matched outlet channels.** In testing, every particle went to whichever outlet happened to draw the most flow, first the top and then the middle. Making the outlet channels longer and narrower, with each one's resistance matched to its share of the flow, would make the channels set the split instead of the tubing. A longer channel adds far more resistance than a small change in tube height, so the split would barely move.
+- **Fix the tubing in place.** Lifting a single outlet tube flipped every particle from the top outlet to the middle one. Clamping all the outlet tubes at the same height and keeping them the same length would stop small movements from changing the result. (This would not need to be applied if the syringe pump had been used.)
+- **Tune the split while watching.** The large particles looked like they were heading for the middle outlet before veering into the top one, so the bands were close to where they should be. With a working outlet pump, the outlet flow rates could be adjusted during the test until the dividing streamline sits between the two bands, then those rates used for the full run.
 
 ## Discussion
 
@@ -134,7 +132,7 @@ Resin-printed moulds can leach uncured monomer and photoinitiator from their sur
 
 ### Why resin printing?
 
-Resin printing can produce 50 µm features and 25 µm layers with a smooth surface, which is needed for the PDMS to bond to the glass. Traditional soft lithography gives finer features but needs a cleanroom, masks and much more time. FDM printing is cheaper, but its layer lines and rougher surface would make the channels leak. With resin printing, I could go from CAD to a finished mould in a day, which made it easy to iterate.
+Resin printing can produce 50 µm features and 25 µm layers with a smooth surface, which is needed for the PDMS to bond to the glass. Traditional soft lithography gives finer features but needs a cleanroom, masks and much more time. FFF printing is cheaper, but its layer lines and rougher surface would make the channels leak. With resin printing, I could go from CAD to a finished mould in a day, which made it easy to iterate.
 
 ### Scaling up or handling more particle sizes
 
