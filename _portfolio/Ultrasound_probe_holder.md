@@ -5,27 +5,27 @@ header:
   teaser: /assets/images/ultrasound/teaser.jpg
 gallery:
   - url: /assets/images/ultrasound/v1-print.jpg
-    image_path: /assets/images/ultrasound/v1-print-th.jpg
+    image_path: /assets/images/ultrasound/v1-print.jpg
     alt: "First prototype in Tough 1500 resin with press-fit peg caps"
     title: "Version 1: resin print with peg caps"
   - url: /assets/images/ultrasound/v2-palm-plate.jpg
-    image_path: /assets/images/ultrasound/v2-palm-plate-th.jpg
+    image_path: /assets/images/ultrasound/v2-palm-plate.jpg
     alt: "Version 2 palm plate printed in Nylon 12"
     title: "Version 2: palm plate"
   - url: /assets/images/ultrasound/v2-cap-large.jpg
-    image_path: /assets/images/ultrasound/v2-cap-large-th.jpg
+    image_path: /assets/images/ultrasound/v2-cap-large.jpg
     alt: "Cap for the large probe"
     title: "Large probe cap"
   - url: /assets/images/ultrasound/v2-cap-slim.jpg
-    image_path: /assets/images/ultrasound/v2-cap-slim-th.jpg
+    image_path: /assets/images/ultrasound/v2-cap-slim.jpg
     alt: "Cap for the slim probe"
     title: "Slim probe cap"
   - url: /assets/images/ultrasound/v2-mounted-large.jpg
-    image_path: /assets/images/ultrasound/v2-mounted-large-th.jpg
+    image_path: /assets/images/ultrasound/v2-mounted-large.jpg
     alt: "Holder with the large probe in place"
     title: "In use with the large probe"
   - url: /assets/images/ultrasound/v2-mounted-slim.jpg
-    image_path: /assets/images/ultrasound/v2-mounted-slim-th.jpg
+    image_path: /assets/images/ultrasound/v2-mounted-slim.jpg
     alt: "Holder with the slim probe in place"
     title: "In use with the slim probe"
 ---
