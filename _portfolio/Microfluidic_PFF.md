@@ -5,31 +5,31 @@ header:
   teaser: /assets/images/pff-device/teaserMF.jpg
 gallery:
   - url: /assets/images/pff-device/cad-sketch.jpg
-    image_path: /assets/images/pff-device/cad-sketch-th.jpg
+    image_path: /assets/images/pff-device/cad-sketch.jpg
     alt: "Parameterised channel sketch in Fusion"
     title: "Channel sketch"
   - url: /assets/images/pff-device/cad-channels.jpg
-    image_path: /assets/images/pff-device/cad-channels-th.jpg
+    image_path: /assets/images/pff-device/cad-channels.jpg
     alt: "Channel regions selected for the extrude"
     title: "Channel layout"
   - url: /assets/images/pff-device/cad-3d.jpg
-    image_path: /assets/images/pff-device/cad-3d-th.jpg
+    image_path: /assets/images/pff-device/cad-3d.jpg
     alt: "3D model of the mould"
     title: "Mould CAD"
   - url: /assets/images/pff-device/mould.jpg
-    image_path: /assets/images/pff-device/mould-th.jpg
+    image_path: /assets/images/pff-device/mould.jpg
     alt: "Resin-printed mould"
     title: "Printed mould"
   - url: /assets/images/pff-device/plasma.jpg
-    image_path: /assets/images/pff-device/plasma-th.jpg
+    image_path: /assets/images/pff-device/plasma.jpg
     alt: "PDMS device and glass slide being plasma treated"
     title: "Plasma treating"
   - url: /assets/images/pff-device/device.jpg
-    image_path: /assets/images/pff-device/device-th.jpg
+    image_path: /assets/images/pff-device/device.jpg
     alt: "Cast PDMS device bonded to a glass slide"
     title: "Cast device"
   - url: /assets/images/pff-device/setup.jpg
-    image_path: /assets/images/pff-device/setup-th.jpg
+    image_path: /assets/images/pff-device/setup.jpg
     alt: "Testing setup with syringe pumps"
     title: "Testing setup"
 ---
@@ -40,11 +40,11 @@ gallery:
 
 Pinched flow fractionation (PFF) is a way of sorting particles by size using only the shape of a microchannel. A sample stream and a buffer stream meet in a narrow "pinch", where the buffer pushes every particle flat against one wall. Because a particle's centre can only get as close to the wall as its own radius, larger particles sit slightly further from the wall than smaller ones. When the channel suddenly widens, the flow is laminar, so those small differences in position are scaled up by the ratio of the broad width to the pinch width, and the particles separate into size-dependent streams.
 
-Enhanced PFF (EPFF) adds a snake-like divider to the broad section. The divider splits the flow into a sink, which removes most of the particle-free buffer, and an enhancing path, which captures only the thin layer of fluid carrying the particles. The enhancing path starts narrow and then widens, so it stretches just the particle-containing part of the flow. How much extra separation this gives depends on the ratio of the hydraulic resistances of the enhancing and sink paths, as described by [Vig and Kristensen (2008)](https//doi.org/10.1063/1.3028652).
+Enhanced PFF (EPFF) adds a snake-like divider to the broad section. The divider splits the flow into a sink, which removes most of the particle-free buffer, and an enhancing path, which captures only the thin layer of fluid carrying the particles. The enhancing path starts narrow and then widens, so it stretches just the particle-containing part of the flow. How much extra separation this gives depends on the ratio of the hydraulic resistances of the enhancing and sink paths, as described by [Vig and Kristensen (2008)](https://doi.org/10.1063/1.3028652).
 
 ### Application
 
-One application is isolating circulating tumour cells (CTCs) from blood. CTCs are very rare compared with white blood cells, but they are larger, so a size-based method can separate them. [Pødenphant et al. (2015)](https//doi.org/10.1039/c5lc01014d) used PFF to separate cancer cells from white blood cells at efficiencies above 90%. Compared with filters, PFF is continuous and label-free and does not clog, and the cells are not squeezed through pores, so they stay viable for further analysis.
+One application is isolating circulating tumour cells (CTCs) from blood. CTCs are very rare compared with white blood cells, but they are larger, so a size-based method can separate them. [Pødenphant et al. (2015)](https://doi.org/10.1039/c5lc01014d) used PFF to separate cancer cells from white blood cells at efficiencies above 90%. Compared with filters, PFF is continuous and label-free and does not clog, and the cells are not squeezed through pores, so they stay viable for further analysis.
 
 My device works at a larger scale, sorting 53–63 µm and 125–150 µm particles. Hypothetically, a sorter like this could grade microbeads or microcapsules for drug delivery, separate pollen or plankton by size in water samples, or remove oversized particles from a powder or slurry before it reaches a narrow nozzle.
 
@@ -66,11 +66,11 @@ Each outlet is a triangle that tapers from the wide segment down to a 1 mm mouth
 
 ### Balancing the outlet flows
 
-For the separation to work, each outlet has to take the right share of the flow which is about 80% through the buffer outlet, 12% through the large outlet and 8% through the small outlet. If one outlet pulls too much, the dividing streamlines shift and particles end up in the wrong outlet. In this year's setup, a syringe pump on each outlet withdraws fluid at a set rate, so the split is controlled directly instead of by channel resistance. In the geometry, the snake's resistances were sized to give the same 20/80 split between the enhancing path and the sink, so the pumps and the channels work together rather than against each other.
+For the separation to work, each outlet has to take the right share of the flow: about 80% through the buffer outlet, 12% through the large outlet and 8% through the small outlet. If one outlet pulls too much, the dividing streamlines shift and particles end up in the wrong outlet. In this year's setup, a syringe pump on each outlet withdraws fluid at a set rate, so the split is controlled directly instead of by channel resistance. In the geometry, the snake's resistances were sized to give the same 20/80 split between the enhancing path and the sink, so the pumps and the channels work together rather than against each other.
 
 ### Embedded CAD model
 
-<iframe src="https://a360.co/4tVa00b" width="100%" height="500" frameborder="0" allowfullscreen></iframe>
+<iframe src="PASTE_FUSION_EMBED_URL_HERE" width="100%" height="500" frameborder="0" allowfullscreen></iframe>
 
 | Parameter | Value |
 |---|---|
@@ -110,9 +110,13 @@ Once the mould was printed and post-processed, Prof. Florian turned it into the 
 
 ![Testing setup with syringe pumps](/assets/images/pff-device/setup.jpg)
 
-{% include video id="YOUR_YOUTUBE_ID" provider="youtube" %}
+{% include video id="6YmO1yyFPwE" provider="youtube" %}
 
-During testing, the syringe pump that controls the outlet flow rates broke down, so we could not set the flow split between the three outlets. The design depends on that split: the enhancing path needs about 20% of the flow, divided between the small and large outlets. Without it, the flow divided according to the downstream tubing instead of the design. [Describe what the video shows, e.g. where the particles travelled, whether they followed the top wall into the narrow path, and which outlets they reached.] [Mention any bubbles or other issues you saw.]
+During testing, the syringe pump that controls the outlet flow rates broke down, so we could not set the flow split between the three outlets. The design depends on that split: the enhancing path needs about 20% of the flow, divided between the small and large outlets. Without the pump, the split was set only by the tubing.
+
+In the video, the particles were pinched against the top wall and captured by the narrow enhancing path, and none left through the buffer outlet. No bubbles formed in the channels. However, every particle, small and large, left through the top (small) outlet. The large particles first followed a path towards the middle outlet, then veered into the top outlet just before the split. This suggests the top outlet was drawing more than its share of the flow, bending the streamlines near the split upwards.
+
+When the TA lifted the middle outlet tube, the result flipped and every particle went to the middle (large) outlet instead. Lifting the tube should have added back-pressure to the middle outlet and sent even more flow to the top, so another change, such as a kink straightening or the other tubes moving, most likely caused this. Either way, it shows how sensitive the split is: a 1 cm difference in tube height adds about 100 Pa, hundreds of times more than the pressure drop through the channels. Without controlled outlet flow rates, the tubing decides where the particles go, not the channel design.
 
 ## Future improvements
 
@@ -138,7 +142,7 @@ To process more sample, several devices could run in parallel or be printed on t
 
 ### What limits the smallest particle size?
 
-The main limit is the printer. Separation depends on particle size relative to the pinch, and the pinch cannot be narrower than the printer allows, so very small particles barely move away from the wall. Surface roughness also matters since particles smaller than about 50 µm can get caught on, or follow, the roughness of the printed channel walls. Finally, the sample stream has to be thinner than the smallest particle radius in the pinch, which needs very high buffer-to-sample flow ratios. For sub-micron particles, Brownian motion would also blur the bands.
+The main limit is the printer. Separation depends on particle size relative to the pinch, and the pinch cannot be narrower than the printer allows, so very small particles barely move away from the wall. Surface roughness also matters: particles smaller than about 50 µm can get caught on, or follow, the roughness of the printed channel walls. Finally, the sample stream has to be thinner than the smallest particle radius in the pinch, which needs very high buffer-to-sample flow ratios. For sub-micron particles, Brownian motion would also blur the bands.
 
 ## Picture gallery
 
