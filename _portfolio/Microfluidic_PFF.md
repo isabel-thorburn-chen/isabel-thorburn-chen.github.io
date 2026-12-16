@@ -144,4 +144,4 @@ The main limit is the printer. Separation depends on particle size relative to t
 
 ## Picture gallery
 
-{% include gallery %}
+{% include gallery caption="CAD, mould, setup and finished device up close" %}
