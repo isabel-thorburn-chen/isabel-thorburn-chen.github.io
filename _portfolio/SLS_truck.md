@@ -20,6 +20,10 @@ gallery:
     image_path: /assets/images/sls-truck/print-pivot-closeup.jpg
     alt: "Close-up of the pivot and kingpin area"
     title: "Pivot and kingpin close-up"
+  - url: /assets/images/sls-truck/print-broken.jpg
+    image_path: /assets/images/sls-truck/print-broken.jpg
+    alt: "Broken hanger with darkened contact areas"
+    title: "Broken hanger after fitting"
   - url: /assets/images/sls-truck/outcome-alsi10mg.jpg
     image_path: /assets/images/sls-truck/outcome-alsi10mg.jpg
     alt: "AlSi10Mg generative design outcome"
@@ -127,7 +131,13 @@ I printed the AlSi10Mg outcome, because it is about a third of the mass of the s
 
 ## Printed prototype
 
-The printed part is nylon, made on the powder bed printer. It is only for checking fit and assembly, not strength. Unfortunately if anyone hopped on a skateboard with the wheels attached with the nylon hanger, they would probably get injured. I checked that the pivot sat in the pivot cup, that the hanger could rotate onto the kingpin past the bushing, and that the motor, pulleys and belt fitted and turned freely.
+The printed part is nylon, made on the powder bed printer. It is only for checking fit and assembly, not strength. Unfortunately if anyone hopped on a skateboard with the wheels attached with the nylon hanger, they would probably get injured.
+
+The motor, pulleys and belt all fitted and turned freely, and the pivot sat properly in the pivot cup. However, the hanger would not go onto the kingpin with the bottom bushing in place. I had considered this risk during the design. In Fusion, I rotated the outcome about the pivot and ran interference checks against the kingpin and bushings. The overlaps were small and sat on the kingpin ring, which was copied from the original hanger, so I expected it to fit once the bushing compressed. In reality it was much tighter than that. I tried angling the hanger and applying pressure to force it over the bushing, but the nylon snapped. I then assembled it without the bottom bushing, which is how it appears in the photos and GIFs.
+
+Looking at the broken hanger, the nylon has darkened wherever it was forced against the bushing and kingpin, probably where the rough sintered surface was rubbed smooth. That shows exactly where the clash was. The cause was that my obstacles covered the bushings and kingpin only in their final, installed position, not the path the hanger sweeps through while it is being fitted. The generated geometry was free to sit right up against the bushing. Adding an obstacle for that swept path, or a clearance offset on the bushing obstacles, would fix this in the next version.
+
+![Broken hanger, with darkened areas where it was forced against the bushing](/assets/images/sls-truck/print-broken.jpg)
 
 ![Printed hanger on its own](/assets/images/sls-truck/print-alone.jpg)
 
@@ -135,7 +145,7 @@ The printed part is nylon, made on the powder bed printer. It is only for checki
 
 ### Turning clearance
 
-![Truck turning on the deck](/assets/images/sls-truck/turning.gif)
+![Truck turning on the deck, assembled without the bottom bushing](/assets/images/sls-truck/turning.gif)
 
 ### Motor, belt and wheels
 
@@ -163,7 +173,7 @@ I think this is because a large share of the volume is fixed preserve geometry, 
 
 ### Critique of generative design
 
-Generative design is useful for exploring shapes a person wouldn't think of and for merging parts. It also gives a range of outcomes for different materials at once, so comparing options is quick once the study is set up. However, it is not automatic. Most of my time went into the setup, completing tasks such as making preserve bodies from the original hanger, converting the belt into a solid, fixing broken obstacle links and clearing interferences before the study would run. The outcome is only as good as that setup. The software doesn't know about assembly motions, so I still had to check by hand that the hanger could rotate onto the kingpin. It also doesn't consider fatigue, which matters for a part loaded thousands of times on every ride. The shapes usually need cleaning up, and they are often only practical with additive manufacturing, which is expensive per part.
+Generative design is useful for exploring shapes a person wouldn't think of and for merging parts. It also gives a range of outcomes for different materials at once, so comparing options is quick once the study is set up. However, it is not automatic. Most of my time went into the setup, completing tasks such as making preserve bodies from the original hanger, converting the belt into a solid, fixing broken obstacle links and clearing interferences before the study would run. The outcome is only as good as that setup. The software doesn't know about assembly motions, so I still had to check by hand that the hanger could rotate onto the kingpin. Even then, my check underestimated how tight the fit was, and the printed hanger snapped when I tried to force it on. The software also doesn't consider fatigue, which matters for a part loaded thousands of times on every ride. The shapes usually need cleaning up, and they are often only practical with additive manufacturing, which is expensive per part.
 
 Generative design is most useful for low-volume, high-value parts where weight really matters, such as aircraft brackets, motorsport parts and custom medical implants. For cheap, high-volume parts like most skateboard trucks, casting a conventional design is still more economical.
 
