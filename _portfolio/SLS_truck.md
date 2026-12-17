@@ -5,43 +5,43 @@ header:
   teaser: /assets/images/sls-truck/teaser.jpg
 gallery:
   - url: /assets/images/sls-truck/print-alone.jpg
-    image_path: /assets/images/sls-truck/print-alone-th.jpg
+    image_path: /assets/images/sls-truck/print-alone.jpg
     alt: "Printed nylon hanger on its own"
     title: "Printed hanger"
   - url: /assets/images/sls-truck/print-on-deck.jpg
-    image_path: /assets/images/sls-truck/print-on-deck-th.jpg
+    image_path: /assets/images/sls-truck/print-on-deck.jpg
     alt: "Printed hanger assembled onto the longboard deck"
     title: "Assembled on the deck"
   - url: /assets/images/sls-truck/print-name.jpg
-    image_path: /assets/images/sls-truck/print-name-th.jpg
+    image_path: /assets/images/sls-truck/print-name.jpg
     alt: "Name cut into the printed hanger"
     title: "Name cut into the part"
   - url: /assets/images/sls-truck/print-pivot-closeup.jpg
-    image_path: /assets/images/sls-truck/print-pivot-closeup-th.jpg
+    image_path: /assets/images/sls-truck/print-pivot-closeup.jpg
     alt: "Close-up of the pivot and kingpin area"
     title: "Pivot and kingpin close-up"
   - url: /assets/images/sls-truck/outcome-alsi10mg.jpg
-    image_path: /assets/images/sls-truck/outcome-alsi10mg-th.jpg
+    image_path: /assets/images/sls-truck/outcome-alsi10mg.jpg
     alt: "AlSi10Mg generative design outcome"
     title: "AlSi10Mg outcome"
   - url: /assets/images/sls-truck/outcome-174ph.jpg
-    image_path: /assets/images/sls-truck/outcome-174ph-th.jpg
+    image_path: /assets/images/sls-truck/outcome-174ph.jpg
     alt: "17-4 PH generative design outcome"
     title: "17-4 PH outcome"
   - url: /assets/images/sls-truck/render-longboard.jpg
-    image_path: /assets/images/sls-truck/render-longboard-th.jpg
+    image_path: /assets/images/sls-truck/render-longboard.jpg
     alt: "Rendering of the longboard with the generative design trucks"
     title: "Longboard render"
   - url: /assets/images/sls-truck/setup-preserves.jpg
-    image_path: /assets/images/sls-truck/setup-preserves-th.jpg
+    image_path: /assets/images/sls-truck/setup-preserves.jpg
     alt: "Preserve geometry for the study"
     title: "Preserve geometry"
   - url: /assets/images/sls-truck/setup-obstacles.jpg
-    image_path: /assets/images/sls-truck/setup-obstacles-th.jpg
+    image_path: /assets/images/sls-truck/setup-obstacles.jpg
     alt: "Obstacle geometry for the study"
     title: "Obstacle geometry"
   - url: /assets/images/sls-truck/setup-loads.jpg
-    image_path: /assets/images/sls-truck/setup-loads-th.jpg
+    image_path: /assets/images/sls-truck/setup-loads.jpg
     alt: "Rider weight loads and fixed constraints"
     title: "Loads and constraints"
 ---
